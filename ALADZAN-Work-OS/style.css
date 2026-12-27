@@ -1,0 +1,103 @@
+@import "tailwindcss";
+body {
+  background: #f5f6f1;
+  color: #193e38;
+  font: 16px/1.5 system-ui;
+  overflow-wrap: anywhere;
+}
+main {
+  max-width: 1060px;
+  margin: auto;
+  padding: 20px 4% 90px;
+}
+header,
+nav,
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+nav {
+  justify-content: start;
+  margin: 26px 0;
+}
+button,
+a {
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 13px;
+  background: #e6ede6;
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover,
+.primary {
+  background: #183f37;
+  color: white;
+}
+article,
+section {
+  background: white;
+  border: 1px solid #dee6dc;
+  border-radius: 21px;
+  padding: clamp(16px, 3vw, 28px);
+  margin: 14px 0;
+}
+h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  letter-spacing: -0.045em;
+  font-weight: 650;
+}
+h2 {
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+small,
+label,
+p {
+  display: block;
+  color: #566c65;
+  font-size: 14px;
+  margin: 6px 0;
+}
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  background: #f6f8f5;
+  color: #143e36;
+  border: 1px solid #cbd9d1;
+  padding: 10px;
+  border-radius: 10px;
+  min-width: 0;
+  font-size: 16px;
+}
+.hero {
+  background: #143f37;
+  color: white;
+}
+.hero p,
+.hero small {
+  color: #d4e9da;
+}
+.hero button,
+.score {
+  background: #dbf69d;
+  color: #183f37;
+}
+.score {
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+code {
+  display: block;
+  background: #edf2ef;
+  padding: 14px;
+  margin: 12px 0;
+  white-space: pre-wrap;
+}
