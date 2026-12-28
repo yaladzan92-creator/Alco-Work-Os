@@ -1,4 +1,4 @@
-# ALADZAN Work OS · Fase 1
+# ALADZAN Work OS — v1.1
 
 React + TypeScript + Tailwind + Vite. Acuan Master Blueprint 1.0, 27 Desember 2026. Aplikasi online, bahasa Indonesia.
 
@@ -13,7 +13,7 @@ npm run dev
 
 Buka alamat localhost yang dicetak Vite. Tanpa kedua variabel Supabase, label DEMO muncul. Data simulasi hanya di localStorage origin tersebut. Pakai satu tab untuk demo. Menghapus data situs akan menghapus demo. Jangan masukkan rahasia. Tidak ada jadwal pribadi bawaan.
 
-Di Hari ini, buka Detail atau Mulai fokus. Di Pekerjaan, buat Area lalu Proyek sebelum Tugas atau Milestone. Edit Proyek untuk menata Workspace. Perintah hanya disalin. Hapus induk juga menghapus anak dan sesi terkait secara permanen. Menyelesaikan sesi tidak menyelesaikan tugas. Gunakan Tandai selesai secara terpisah.
+Di Beranda, pilih salah satu dari empat template lalu buka atau buat ruang kerja. Proyek, kampanye, konten dan ruang tugas mempunyai catatan, multi-link, checklist, target, progres, riwayat dan timer. Mulai bekerja dari proyek; isi hasil, kendala dan langkah berikutnya saat mengakhiri sesi. Tandai tugas selesai secara terpisah. Catatan disimpan dengan tombol Simpan catatan. Data v1.0 tetap terbaca, tanpa migrasi SQL baru. Penghapusan induk tetap menghapus turunannya dan riwayat terkait secara permanen setelah konfirmasi.
 
 ## Supabase opsional
 
@@ -39,3 +39,8 @@ python acceptance.py
 ```
 
 Port preview 4173. CHROMIUM dapat menunjuk executable lain. Lihat TEST-REPORT.md untuk batas verifikasi.
+
+
+## Batas versi 1.1
+Pemasaran dicatat manual, konten memiliki tahapan produksi, dan checklist harian belum membuat rutinitas berulang otomatis. Google Calendar dan tracker desktop tetap fase berikutnya. Lihat TEST-REPORT-v1.1.md untuk hasil revisi.
+
